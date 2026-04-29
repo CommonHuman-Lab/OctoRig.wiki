@@ -15,7 +15,6 @@ Welcome to the OctoRig wiki. Use the links below to navigate.
 - [Lab: Metasploitable2](Lab-Metasploitable2)
 - [Lab: WebGoat](Lab-WebGoat)
 - [Lab: HTB Style](Lab-HTB-Style)
-- [Lab: Kioptrix](Lab-Kioptrix)
 - [Lab: VulnAD](Lab-VulnAD)
 
 ## Development
