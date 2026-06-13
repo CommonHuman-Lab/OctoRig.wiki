@@ -24,5 +24,4 @@ All labs run as named Docker containers with the `octorig-` prefix. Each is self
 | 14 | **DVWA** | Damn Vulnerable Web App — PHP/MySQL classic | `172.28.13.2` |
 | 15 | **Metasploitable2** | Linux VM with intentionally vulnerable services | `172.28.14.2` |
 | 16 | **WebGoat** | OWASP WebGoat — lesson-based Java security training | `172.28.15.2` |
-| 17 | **HTB Style** | HackTheBox-style CTFd platform + vulnerable challenge | `172.28.16.2`, `172.28.16.3` |
-| 18 | **VulnAD** | Vulnerable Active Directory — Samba4 AD with AD attack paths | `172.28.17.2` |
+| 17 | **VulnAD** | Vulnerable Active Directory — Samba4 AD with AD attack paths | `172.28.17.2` |
