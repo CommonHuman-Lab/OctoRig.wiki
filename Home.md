@@ -13,5 +13,4 @@ Welcome to the OctoRig wiki. Use the links below to navigate.
 
 ## Reference
 
-- [VulnAD Attack Guide](VulnAD-Attack-Guide) — Attack paths, credentials, tool examples
 - [Troubleshooting](Troubleshooting) — Common issues and fixes
